@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://priyankpathak-r.github.io/executable-business-rules-preprint/sitemap.xml
